@@ -1,0 +1,3 @@
+Name: John Doe
+Course: Computer Science 101
+One thing I learned about GitHub: GitHub helps track code changes and collaborate with others.
